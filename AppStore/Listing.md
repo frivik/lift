@@ -69,7 +69,7 @@ First release.
 
 - iPhone (1206 × 2622, the size App Store Connect asks for): `Screenshots/iPhone-6.3/` — upload in file order.
   `Screenshots/iPhone-6.9/` has the full-size originals.
-- Apple Watch (368 × 448): `Screenshots/Watch-368/`. `Screenshots/Watch/` has the simulator originals.
+- Apple Watch (422 × 514, Apple Watch Ultra 4): `Screenshots/Watch-Ultra/`. Older Series 6-size copies are in `Screenshots/Watch-368/`.
 
 ## App Privacy (the "nutrition label")
 
