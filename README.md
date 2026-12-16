@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="96" alt="Blovik icon">
+
 # Blovik
 
 A free, open-source strength-training log for iPhone and Apple Watch that tells you what to lift next.
