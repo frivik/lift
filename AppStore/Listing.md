@@ -67,9 +67,9 @@ First release.
 
 ## Screenshots
 
-- iPhone 6.9" (1320 × 2868): `Screenshots/iPhone-6.9/` — upload in file order.
-  App Store Connect scales these down for smaller iPhones.
-- Apple Watch (374 × 446, Series 10/11 42 mm size): `Screenshots/Watch/`.
+- iPhone (1206 × 2622, the size App Store Connect asks for): `Screenshots/iPhone-6.3/` — upload in file order.
+  `Screenshots/iPhone-6.9/` has the full-size originals.
+- Apple Watch (368 × 448): `Screenshots/Watch-368/`. `Screenshots/Watch/` has the simulator originals.
 
 ## App Privacy (the "nutrition label")
 
@@ -80,8 +80,8 @@ First release.
 ## Age rating
 
 Answer **None / No** to every question (no violence, mature content, gambling,
-user-generated content, web access or unrestricted messaging). Result: **4+**.
-If asked about medical or treatment information: No — the app gives training advice, not medical advice.
+user-generated content, web access or messaging), except **Health or wellness topics: Yes**
+(the app gives training advice). Medical or treatment information: None. Result: **9+**.
 
 ## Export compliance
 
