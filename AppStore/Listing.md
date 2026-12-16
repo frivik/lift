@@ -1,0 +1,96 @@
+# Liftbook — App Store listing
+
+Everything App Store Connect asks for, ready to paste. Character limits are Apple's.
+
+## App information
+
+| Field | Value |
+|---|---|
+| Name (30) | Liftbook |
+| Subtitle (30) | Gym log with smart progression |
+| Bundle ID | app.liftbook.Liftbook |
+| SKU | liftbook-ios-1 |
+| Primary category | Health & Fitness |
+| Secondary category | Sports (optional) |
+| Price | Free (no in-app purchases) |
+| Version / build | 1.0 (1) |
+| Copyright | 2026 *the seller name of your developer account* |
+| Privacy policy URL | https://pianoreader.github.io/liftbook/privacy.html |
+| Support URL | https://pianoreader.github.io/liftbook/ |
+
+## Promotional text (170)
+
+Free, no account, no ads. Log every set in a tap — on your iPhone or Apple Watch — and get science-based advice on what to lift next time.
+
+## Description (4000)
+
+Liftbook is a free strength-training log that tells you what to lift next.
+
+LOG FAST
+• Over 200 exercises: barbell, dumbbell, machine, cable and bodyweight, including assisted pull-ups and dips
+• The set you're on shows large: tap the reps you did and how many you had left in the tank, then Complete Set
+• Fell short? The next set adjusts to what you managed
+• Routines, supersets, warm-up sets and a plate calculator
+• A rest timer that starts on its own, with a Live Activity on the Lock Screen
+
+SMART PROGRESSION
+• Double progression: add reps within your range, then add weight
+• Recommendations from your last sessions: increase, hold, or deload when you stall
+• Reps in reserve (RIR) to keep most sets close to, but not at, failure
+• Weekly sets per muscle, compared with the 10–20 sets range research supports for growth
+
+SEE YOUR PROGRESS
+• Charts for estimated 1RM, top set, volume and best reps
+• Personal records as they happen
+• Weekly volume, sets and workouts over 12 weeks
+
+APPLE WATCH
+• Log sets from your wrist and see your heart rate
+• Rest countdown with a tap when it's time to go
+• Everything stays in sync with your iPhone
+
+YOUR DATA STAYS WITH YOU
+• No account, no ads, no tracking
+• Liftbook never connects to the internet. Check it yourself in the App Privacy Report
+• Workouts can be saved to Apple Health
+• Back up to Files or export as CSV whenever you like
+
+Free, forever. Available in English, German, French and Spanish.
+
+## Keywords (100, comma-separated, no spaces needed)
+
+gym,workout,log,tracker,strength,weightlifting,progressive overload,sets,reps,rir,1rm,bodybuilding
+
+## What's New (version 1.0)
+
+First release.
+
+## Screenshots
+
+- iPhone 6.9" (1320 × 2868): `Screenshots/iPhone-6.9/` — upload in file order.
+  App Store Connect scales these down for smaller iPhones.
+- Apple Watch (374 × 446, Series 10/11 42 mm size): `Screenshots/Watch/`.
+
+## App Privacy (the "nutrition label")
+
+- **Do you or your third-party partners collect data from this app?** → **No, we do not collect data from this app.**
+  Result on the App Store: *Data Not Collected*.
+  (Data that stays on the device or goes to the user's own Apple Health isn't "collected" in Apple's sense.)
+
+## Age rating
+
+Answer **None / No** to every question (no violence, mature content, gambling,
+user-generated content, web access or unrestricted messaging). Result: **4+**.
+If asked about medical or treatment information: No — the app gives training advice, not medical advice.
+
+## Export compliance
+
+Already answered in the build (`ITSAppUsesNonExemptEncryption = NO`); App Store Connect won't ask.
+
+## Notes for App Review
+
+Liftbook works fully offline and needs no account or sign-in.
+To try it quickly: on the Train tab, tap "Start an empty workout" (or a routine after creating one),
+add an exercise, and check off sets. HealthKit is used only to save finished workouts and read body
+weight (both optional, under Settings → Apple Health). The Apple Watch app mirrors the workout started
+on the iPhone and reads heart rate during a workout session.

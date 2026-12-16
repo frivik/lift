@@ -1,0 +1,64 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSHealthShareUsageDescription": {
+      "comment": "Permission text shown by watchOS",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook liest während eines Trainings deine Herzfrequenz und Kalorien, um sie auf deiner Watch und deinem iPhone anzuzeigen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook reads your heart rate and calories during a workout to show them on your watch and iPhone."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook lee tu frecuencia cardiaca y tus calorías durante un entrenamiento para mostrarlas en tu reloj y en tu iPhone."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook lit votre fréquence cardiaque et vos calories pendant une séance pour les afficher sur votre montre et votre iPhone."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "comment": "Permission text shown by watchOS",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook sichert deine Trainings als Krafttraining mit Herzfrequenz und Kalorien in Health."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook saves your workouts as strength training, with heart rate and calories, to Apple Health."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook guarda tus entrenamientos como fuerza, con frecuencia cardiaca y calorías, en Salud."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook enregistre vos séances comme musculation, avec fréquence cardiaque et calories, dans Santé."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

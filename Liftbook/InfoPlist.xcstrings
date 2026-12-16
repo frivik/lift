@@ -1,0 +1,64 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSHealthShareUsageDescription": {
+      "comment": "Permission text shown by iOS",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook liest dein Körpergewicht, um die Last bei Körpergewichtsübungen wie Klimmzügen und Dips zu berechnen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook reads your body weight to calculate the load of bodyweight exercises such as pull-ups and dips."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook lee tu peso corporal para calcular la carga de ejercicios como dominadas y fondos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook lit votre poids pour calculer la charge des exercices au poids du corps comme les tractions et les dips."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "comment": "Permission text shown by iOS",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook sichert deine abgeschlossenen Trainings als Krafttraining sowie dein eingetragenes Körpergewicht in Health."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook saves your finished workouts as strength training, and your logged body weight, to Apple Health."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook guarda tus entrenamientos terminados como fuerza, y tu peso corporal registrado, en Salud."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liftbook enregistre vos séances terminées comme musculation, ainsi que votre poids, dans Santé."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
