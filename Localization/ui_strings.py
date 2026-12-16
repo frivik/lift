@@ -1,4 +1,4 @@
-# UI translations for Liftbook: English key -> (German, French, Spanish).
+# UI translations for Blovik: English key -> (German, French, Spanish).
 # Keys are exactly what the Swift compiler extracts (see make_catalogs.py).
 # Conventions follow Apple's own localizations: "du" in German, "vous" in French,
 # "tú" in Spanish; Apple's names for system features (Health / Santé / Salud,
@@ -88,26 +88,26 @@ T = {
     "Last done %@": ("Zuletzt %@", "Dernière fois %@", "Última vez %@"),
     "Not done yet": ("Noch nicht gemacht", "Pas encore fait", "Aún no realizada"),
     "Create a routine": ("Plan erstellen", "Créer un programme", "Crear una rutina"),
-    "Save the workouts you repeat (Push, Pull, Legs, Upper A…) and start them with one tap. Liftbook rotates through them in order and fills in your targets.": (
-        "Sichere Trainings, die du wiederholst (Push, Pull, Beine, Oberkörper A …), und starte sie mit einem Tippen. Liftbook wechselt sie der Reihe nach ab und trägt deine Ziele ein.",
-        "Enregistrez les séances que vous répétez (Push, Pull, Jambes, Haut A…) et lancez-les d’un toucher. Liftbook les enchaîne dans l’ordre et remplit vos objectifs.",
-        "Guarda los entrenamientos que repites (empuje, tirón, piernas, torso A…) y empiézalos con un toque. Liftbook los alterna en orden y rellena tus objetivos."),
+    "Save the workouts you repeat (Push, Pull, Legs, Upper A…) and start them with one tap. Blovik rotates through them in order and fills in your targets.": (
+        "Sichere Trainings, die du wiederholst (Push, Pull, Beine, Oberkörper A …), und starte sie mit einem Tippen. Blovik wechselt sie der Reihe nach ab und trägt deine Ziele ein.",
+        "Enregistrez les séances que vous répétez (Push, Pull, Jambes, Haut A…) et lancez-les d’un toucher. Blovik les enchaîne dans l’ordre et remplit vos objectifs.",
+        "Guarda los entrenamientos que repites (empuje, tirón, piernas, torso A…) y empiézalos con un toque. Blovik los alterna en orden y rellena tus objetivos."),
     "Workouts": ("Trainings", "Séances", "Entrenamientos"),
     "Sets this week": ("Wochensätze", "Séries/semaine", "Series/semana"),
     "Week streak": ("Wochen am Stück", "Sem. d’affilée", "Semanas seguidas"),
-    "How Liftbook works": ("So funktioniert Liftbook", "Comment fonctionne Liftbook", "Cómo funciona Liftbook"),
-    "Start a workout, add exercises and check off each set. After every session Liftbook suggests your next weight and reps using double progression, and tracks your weekly volume per muscle.": (
-        "Starte ein Training, füge Übungen hinzu und hake jeden Satz ab. Nach jeder Einheit schlägt Liftbook mit doppelter Progression dein nächstes Gewicht und deine Wiederholungen vor und verfolgt dein wöchentliches Volumen pro Muskel.",
-        "Commencez une séance, ajoutez des exercices et cochez chaque série. Après chaque séance, Liftbook propose votre prochaine charge et vos répétitions selon la double progression, et suit votre volume hebdomadaire par muscle.",
-        "Empieza un entrenamiento, añade ejercicios y marca cada serie. Después de cada sesión, Liftbook te sugiere el siguiente peso y las repeticiones con la doble progresión, y sigue tu volumen semanal por músculo."),
+    "How Blovik works": ("So funktioniert Blovik", "Comment fonctionne Blovik", "Cómo funciona Blovik"),
+    "Start a workout, add exercises and check off each set. After every session Blovik suggests your next weight and reps using double progression, and tracks your weekly volume per muscle.": (
+        "Starte ein Training, füge Übungen hinzu und hake jeden Satz ab. Nach jeder Einheit schlägt Blovik mit doppelter Progression dein nächstes Gewicht und deine Wiederholungen vor und verfolgt dein wöchentliches Volumen pro Muskel.",
+        "Commencez une séance, ajoutez des exercices et cochez chaque série. Après chaque séance, Blovik propose votre prochaine charge et vos répétitions selon la double progression, et suit votre volume hebdomadaire par muscle.",
+        "Empieza un entrenamiento, añade ejercicios y marca cada serie. Después de cada sesión, Blovik te sugiere el siguiente peso y las repeticiones con la doble progresión, y sigue tu volumen semanal por músculo."),
     "Repeat a recent workout": ("Letztes Training wiederholen", "Refaire une séance récente", "Repetir un entrenamiento reciente"),
     "Finish your current workout to start another.": ("Beende dein aktuelles Training, um ein neues zu starten.", "Terminez votre séance en cours pour en commencer une autre.", "Termina tu entrenamiento actual para empezar otro."),
 
     # MARK: Routines
-    "Routines rotate in this order: Liftbook suggests the one after the routine you did last. Drag to change the order.": (
-        "Pläne wechseln sich in dieser Reihenfolge ab: Liftbook schlägt den Plan nach dem zuletzt trainierten vor. Zum Ändern der Reihenfolge ziehen.",
-        "Les programmes s’enchaînent dans cet ordre : Liftbook propose celui qui suit le dernier effectué. Faites glisser pour changer l’ordre.",
-        "Las rutinas se alternan en este orden: Liftbook sugiere la que va después de la última que hiciste. Arrastra para cambiar el orden."),
+    "Routines rotate in this order: Blovik suggests the one after the routine you did last. Drag to change the order.": (
+        "Pläne wechseln sich in dieser Reihenfolge ab: Blovik schlägt den Plan nach dem zuletzt trainierten vor. Zum Ändern der Reihenfolge ziehen.",
+        "Les programmes s’enchaînent dans cet ordre : Blovik propose celui qui suit le dernier effectué. Faites glisser pour changer l’ordre.",
+        "Las rutinas se alternan en este orden: Blovik sugiere la que va después de la última que hiciste. Arrastra para cambiar el orden."),
     "No routines yet": ("Noch keine Pläne", "Aucun programme", "Aún no hay rutinas"),
     "Create one, or save a finished workout as a routine from History.": (
         "Erstelle einen oder sichere ein abgeschlossenes Training im Verlauf als Plan.",
@@ -507,7 +507,7 @@ T = {
         "Sichert abgeschlossene Trainings als Krafttraining und gleicht dein Körpergewicht ab.",
         "Enregistre les séances terminées comme musculation et synchronise votre poids.",
         "Guarda los entrenamientos terminados como fuerza y sincroniza tu peso corporal."),
-    "The science behind Liftbook": ("Die Wissenschaft hinter Liftbook", "La science derrière Liftbook", "La ciencia detrás de Liftbook"),
+    "The science behind Blovik": ("Die Wissenschaft hinter Blovik", "La science derrière Blovik", "La ciencia detrás de Blovik"),
     "Done": ("Fertig", "OK", "OK"),
     "Delete all workouts?": ("Alle Trainings löschen?", "Supprimer toutes les séances ?", "¿Eliminar todos los entrenamientos?"),
     "This permanently deletes your whole training history. Exercises, routines and body weight are kept. This can't be undone.": (
@@ -538,23 +538,23 @@ T = {
         "Une barre olympique standard pèse 20 kg (45 lb) ; une barre femme 15 kg (35 lb).",
         "Una barra olímpica estándar pesa 20 kg (45 lb); la de mujer, 15 kg (35 lb)."),
     "Plates you have": ("Deine Scheiben", "Vos disques", "Tus discos"),
-    "This file isn't a Liftbook backup.": ("Diese Datei ist kein Liftbook-Backup.", "Ce fichier n’est pas une sauvegarde Liftbook.", "Este archivo no es una copia de Liftbook."),
-    "This backup was made by a newer version of Liftbook (format %lld). Update the app, then try again.": (
-        "Dieses Backup stammt von einer neueren Liftbook-Version (Format %lld). Aktualisiere die App und versuche es erneut.",
-        "Cette sauvegarde provient d’une version plus récente de Liftbook (format %lld). Mettez l’app à jour, puis réessayez.",
-        "Esta copia se hizo con una versión más reciente de Liftbook (formato %lld). Actualiza la app y vuelve a intentarlo."),
+    "This file isn't a Blovik backup.": ("Diese Datei ist kein Blovik-Backup.", "Ce fichier n’est pas une sauvegarde Blovik.", "Este archivo no es una copia de Blovik."),
+    "This backup was made by a newer version of Blovik (format %lld). Update the app, then try again.": (
+        "Dieses Backup stammt von einer neueren Blovik-Version (Format %lld). Aktualisiere die App und versuche es erneut.",
+        "Cette sauvegarde provient d’une version plus récente de Blovik (format %lld). Mettez l’app à jour, puis réessayez.",
+        "Esta copia se hizo con una versión más reciente de Blovik (formato %lld). Actualiza la app y vuelve a intentarlo."),
     "Apple Health isn't available on this device.": ("Health ist auf diesem Gerät nicht verfügbar.", "Santé n’est pas disponible sur cet appareil.", "Salud no está disponible en este dispositivo."),
-    "This build of Liftbook doesn't include the HealthKit capability. In Xcode, add it under Signing & Capabilities (needs a paid Apple Developer account), then build again.": (
-        "Dieser Build von Liftbook enthält die HealthKit-Funktion nicht. Füge sie in Xcode unter „Signing & Capabilities“ hinzu (erfordert einen kostenpflichtigen Apple Developer-Account) und erstelle die App erneut.",
-        "Cette version de Liftbook n’inclut pas la fonctionnalité HealthKit. Dans Xcode, ajoutez-la sous « Signing & Capabilities » (compte Apple Developer payant requis), puis recompilez.",
-        "Esta compilación de Liftbook no incluye la función HealthKit. En Xcode, añádela en «Signing & Capabilities» (requiere una cuenta de pago de Apple Developer) y vuelve a compilar."),
+    "This build of Blovik doesn't include the HealthKit capability. In Xcode, add it under Signing & Capabilities (needs a paid Apple Developer account), then build again.": (
+        "Dieser Build von Blovik enthält die HealthKit-Funktion nicht. Füge sie in Xcode unter „Signing & Capabilities“ hinzu (erfordert einen kostenpflichtigen Apple Developer-Account) und erstelle die App erneut.",
+        "Cette version de Blovik n’inclut pas la fonctionnalité HealthKit. Dans Xcode, ajoutez-la sous « Signing & Capabilities » (compte Apple Developer payant requis), puis recompilez.",
+        "Esta compilación de Blovik no incluye la función HealthKit. En Xcode, añádela en «Signing & Capabilities» (requiere una cuenta de pago de Apple Developer) y vuelve a compilar."),
 
     # MARK: Body weight
     "Log body weight": ("Körpergewicht eintragen", "Enregistrer le poids", "Registrar peso corporal"),
-    "Liftbook uses your latest body weight for pull-ups, dips, push-ups and other bodyweight exercises, so they count toward your volume and estimated 1RM.": (
-        "Liftbook nutzt dein aktuelles Körpergewicht für Klimmzüge, Dips, Liegestütze und andere Körpergewichtsübungen, damit sie ins Volumen und ins geschätzte 1RM einfließen.",
-        "Liftbook utilise votre dernier poids pour les tractions, dips, pompes et autres exercices au poids du corps, afin qu’ils comptent dans votre volume et votre 1RM estimé.",
-        "Liftbook usa tu último peso corporal para dominadas, fondos, flexiones y otros ejercicios con peso corporal, para que cuenten en tu volumen y 1RM estimado."),
+    "Blovik uses your latest body weight for pull-ups, dips, push-ups and other bodyweight exercises, so they count toward your volume and estimated 1RM.": (
+        "Blovik nutzt dein aktuelles Körpergewicht für Klimmzüge, Dips, Liegestütze und andere Körpergewichtsübungen, damit sie ins Volumen und ins geschätzte 1RM einfließen.",
+        "Blovik utilise votre dernier poids pour les tractions, dips, pompes et autres exercices au poids du corps, afin qu’ils comptent dans votre volume et votre 1RM estimé.",
+        "Blovik usa tu último peso corporal para dominadas, fondos, flexiones y otros ejercicios con peso corporal, para que cuenten en tu volumen y 1RM estimado."),
     "New entries are also saved to Apple Health.": ("Neue Einträge werden auch in Health gesichert.", "Les nouvelles entrées sont aussi enregistrées dans Santé.", "Los registros nuevos también se guardan en Salud."),
     "Trend": ("Verlauf", "Tendance", "Tendencia"),
     "No entries yet.": ("Noch keine Einträge.", "Aucune entrée.", "Aún no hay registros."),
@@ -573,30 +573,30 @@ T = {
     "Per side: %@": ("Pro Seite: %@", "De chaque côté : %@", "Por lado: %@"),
 
     # MARK: Science
-    "Liftbook's recommendations follow published resistance-training research. They are guidelines, not medical advice. Listen to your body, and stop if something hurts.": (
-        "Die Empfehlungen von Liftbook folgen veröffentlichter Forschung zum Krafttraining. Sie sind Richtwerte, keine medizinische Beratung. Hör auf deinen Körper und hör auf, wenn etwas schmerzt.",
-        "Les recommandations de Liftbook s’appuient sur la recherche publiée en musculation. Ce sont des repères, pas des conseils médicaux. Écoutez votre corps et arrêtez si quelque chose fait mal.",
-        "Las recomendaciones de Liftbook siguen la investigación publicada sobre entrenamiento de fuerza. Son pautas, no consejo médico. Escucha a tu cuerpo y para si algo te duele."),
-    "In Liftbook": ("In Liftbook", "Dans Liftbook", "En Liftbook"),
+    "Blovik's recommendations follow published resistance-training research. They are guidelines, not medical advice. Listen to your body, and stop if something hurts.": (
+        "Die Empfehlungen von Blovik folgen veröffentlichter Forschung zum Krafttraining. Sie sind Richtwerte, keine medizinische Beratung. Hör auf deinen Körper und hör auf, wenn etwas schmerzt.",
+        "Les recommandations de Blovik s’appuient sur la recherche publiée en musculation. Ce sont des repères, pas des conseils médicaux. Écoutez votre corps et arrêtez si quelque chose fait mal.",
+        "Las recomendaciones de Blovik siguen la investigación publicada sobre entrenamiento de fuerza. Son pautas, no consejo médico. Escucha a tu cuerpo y para si algo te duele."),
+    "In Blovik": ("In Blovik", "Dans Blovik", "En Blovik"),
     "References": ("Quellen", "Références", "Referencias"),
     "Progressive overload: double progression": ("Progressive Überlastung: doppelte Progression", "Surcharge progressive : double progression", "Sobrecarga progresiva: doble progresión"),
     "Muscles adapt to the demands you place on them, so the load or reps have to go up over time. The American College of Sports Medicine recommends raising the load by about 2–10 % once you can do more reps than your target (ACSM, 2009).": (
         "Muskeln passen sich an die Belastung an, die du ihnen abverlangst – Gewicht oder Wiederholungen müssen also mit der Zeit steigen. Das American College of Sports Medicine empfiehlt, die Last um etwa 2–10 % zu erhöhen, sobald du mehr Wiederholungen als dein Ziel schaffst (ACSM, 2009).",
         "Les muscles s’adaptent aux contraintes qu’on leur impose : la charge ou les répétitions doivent donc augmenter avec le temps. L’American College of Sports Medicine recommande d’augmenter la charge d’environ 2 à 10 % dès que vous dépassez votre objectif de répétitions (ACSM, 2009).",
         "Los músculos se adaptan a las exigencias que les impones, así que la carga o las repeticiones tienen que subir con el tiempo. El American College of Sports Medicine recomienda subir la carga entre un 2 y un 10 % cuando puedas hacer más repeticiones que tu objetivo (ACSM, 2009)."),
-    "You work within a rep range. When every working set reaches the top of the range, Liftbook adds about 2.5 % (at least one weight step for that equipment: plates, dumbbells, machines and kettlebells each have their own step) and you start again at the bottom of the range. Until then it asks you to add reps at the same weight.": (
-        "Du trainierst in einem Wiederholungsbereich. Erreicht jeder Arbeitssatz das obere Ende, erhöht Liftbook um etwa 2,5 % (mindestens einen Gewichtsschritt für das Gerät: Scheiben, Kurzhanteln, Maschinen und Kettlebells haben jeweils eigene Schritte), und du beginnst wieder am unteren Ende. Bis dahin sollst du bei gleichem Gewicht Wiederholungen hinzufügen.",
-        "Vous travaillez dans une plage de répétitions. Quand chaque série de travail atteint le haut de la plage, Liftbook ajoute environ 2,5 % (au moins un palier pour ce matériel : disques, haltères, machines et kettlebells ont chacun leur palier) et vous repartez du bas de la plage. D’ici là, il vous demande d’ajouter des répétitions à charge égale.",
-        "Trabajas dentro de un rango de repeticiones. Cuando todas las series efectivas llegan al máximo del rango, Liftbook sube un 2,5 % aproximadamente (al menos un salto de peso para ese material: discos, mancuernas, máquinas y kettlebells tienen cada uno el suyo) y vuelves a empezar por abajo. Hasta entonces, te pide sumar repeticiones con el mismo peso."),
+    "You work within a rep range. When every working set reaches the top of the range, Blovik adds about 2.5 % (at least one weight step for that equipment: plates, dumbbells, machines and kettlebells each have their own step) and you start again at the bottom of the range. Until then it asks you to add reps at the same weight.": (
+        "Du trainierst in einem Wiederholungsbereich. Erreicht jeder Arbeitssatz das obere Ende, erhöht Blovik um etwa 2,5 % (mindestens einen Gewichtsschritt für das Gerät: Scheiben, Kurzhanteln, Maschinen und Kettlebells haben jeweils eigene Schritte), und du beginnst wieder am unteren Ende. Bis dahin sollst du bei gleichem Gewicht Wiederholungen hinzufügen.",
+        "Vous travaillez dans une plage de répétitions. Quand chaque série de travail atteint le haut de la plage, Blovik ajoute environ 2,5 % (au moins un palier pour ce matériel : disques, haltères, machines et kettlebells ont chacun leur palier) et vous repartez du bas de la plage. D’ici là, il vous demande d’ajouter des répétitions à charge égale.",
+        "Trabajas dentro de un rango de repeticiones. Cuando todas las series efectivas llegan al máximo del rango, Blovik sube un 2,5 % aproximadamente (al menos un salto de peso para ese material: discos, mancuernas, máquinas y kettlebells tienen cada uno el suyo) y vuelves a empezar por abajo. Hasta entonces, te pide sumar repeticiones con el mismo peso."),
     "Effort: train close to failure": ("Intensität: nah am Muskelversagen trainieren", "Effort : s’entraîner près de l’échec", "Esfuerzo: entrena cerca del fallo"),
     "Muscle growth tends to increase as sets get closer to failure, while strength gains are less sensitive to it (Robinson et al., 2024). Going all the way to failure on every set is not required for growth (Refalo et al., 2023). Reps in reserve (RIR) is a validated way to rate effort (Zourdos et al., 2016).": (
         "Das Muskelwachstum nimmt tendenziell zu, je näher Sätze am Muskelversagen enden, während Kraftzuwächse weniger davon abhängen (Robinson et al., 2024). Für Wachstum muss nicht jeder Satz bis zum Versagen gehen (Refalo et al., 2023). Wiederholungen in Reserve (RIR) sind ein validiertes Maß für die Anstrengung (Zourdos et al., 2016).",
         "La prise de muscle tend à augmenter à mesure que les séries se rapprochent de l’échec, alors que les gains de force y sont moins sensibles (Robinson et al., 2024). Aller jusqu’à l’échec à chaque série n’est pas nécessaire pour progresser (Refalo et al., 2023). Les répétitions en réserve (RIR) sont un moyen validé d’évaluer l’effort (Zourdos et al., 2016).",
         "El crecimiento muscular tiende a aumentar cuanto más cerca del fallo terminan las series, mientras que la fuerza depende menos de ello (Robinson et al., 2024). No hace falta llegar al fallo en cada serie para crecer (Refalo et al., 2023). Las repeticiones en reserva (RIR) son una forma validada de medir el esfuerzo (Zourdos et al., 2016)."),
-    "Log RIR optionally on each set and Liftbook sizes its advice by it. Sets to failure at the top of the range get the smallest possible jump; sets 3+ reps short of failure get a bigger one (about 5 %) or a goal of two extra reps; 4+ reps in reserve raises the weight before you reach the top of the range. Aim for roughly 0–3 RIR on working sets.": (
-        "Trag bei jedem Satz optional die RIR ein, und Liftbook passt seine Empfehlung daran an. Sätze bis zum Versagen am oberen Ende ergeben den kleinstmöglichen Sprung; Sätze mit 3+ Wiederholungen Reserve einen größeren (etwa 5 %) oder das Ziel von zwei zusätzlichen Wiederholungen; bei 4+ Wiederholungen Reserve steigt das Gewicht schon vor dem oberen Ende. Ziel sind bei Arbeitssätzen etwa 0–3 RIR.",
-        "Saisissez éventuellement le RIR à chaque série : Liftbook ajuste ses conseils en conséquence. Les séries à l’échec en haut de la plage donnent le plus petit palier possible ; celles à 3 répétitions ou plus de l’échec, un palier plus grand (environ 5 %) ou un objectif de deux répétitions en plus ; avec 4 répétitions ou plus en réserve, la charge augmente avant d’atteindre le haut de la plage. Visez environ 0 à 3 RIR sur les séries de travail.",
-        "Registra, si quieres, las RIR de cada serie y Liftbook ajustará sus consejos. Las series al fallo en el máximo del rango dan el salto más pequeño posible; las que acaban a 3 o más repeticiones del fallo, uno mayor (un 5 % aproximadamente) o el objetivo de dos repeticiones más; con 4 o más en reserva, el peso sube antes de llegar al máximo del rango. Apunta a unas 0–3 RIR en las series efectivas."),
+    "Log RIR optionally on each set and Blovik sizes its advice by it. Sets to failure at the top of the range get the smallest possible jump; sets 3+ reps short of failure get a bigger one (about 5 %) or a goal of two extra reps; 4+ reps in reserve raises the weight before you reach the top of the range. Aim for roughly 0–3 RIR on working sets.": (
+        "Trag bei jedem Satz optional die RIR ein, und Blovik passt seine Empfehlung daran an. Sätze bis zum Versagen am oberen Ende ergeben den kleinstmöglichen Sprung; Sätze mit 3+ Wiederholungen Reserve einen größeren (etwa 5 %) oder das Ziel von zwei zusätzlichen Wiederholungen; bei 4+ Wiederholungen Reserve steigt das Gewicht schon vor dem oberen Ende. Ziel sind bei Arbeitssätzen etwa 0–3 RIR.",
+        "Saisissez éventuellement le RIR à chaque série : Blovik ajuste ses conseils en conséquence. Les séries à l’échec en haut de la plage donnent le plus petit palier possible ; celles à 3 répétitions ou plus de l’échec, un palier plus grand (environ 5 %) ou un objectif de deux répétitions en plus ; avec 4 répétitions ou plus en réserve, la charge augmente avant d’atteindre le haut de la plage. Visez environ 0 à 3 RIR sur les séries de travail.",
+        "Registra, si quieres, las RIR de cada serie y Blovik ajustará sus consejos. Las series al fallo en el máximo del rango dan el salto más pequeño posible; las que acaban a 3 o más repeticiones del fallo, uno mayor (un 5 % aproximadamente) o el objetivo de dos repeticiones más; con 4 o más en reserva, el peso sube antes de llegar al máximo del rango. Apunta a unas 0–3 RIR en las series efectivas."),
     "Volume: weekly sets per muscle": ("Volumen: wöchentliche Sätze pro Muskel", "Volume : séries hebdomadaires par muscle", "Volumen: series semanales por músculo"),
     "Weekly volume is a key driver of muscle growth. Doing 10 or more weekly sets per muscle produced more growth than fewer sets (Schoenfeld, Ogborn & Krieger, 2017). Newer meta-regressions suggest gains keep rising with more volume, with diminishing returns (Pelland et al., 2024).": (
         "Das Wochenvolumen ist ein wichtiger Treiber für Muskelwachstum. 10 oder mehr wöchentliche Sätze pro Muskel führten zu mehr Wachstum als weniger Sätze (Schoenfeld, Ogborn & Krieger, 2017). Neuere Meta-Regressionen deuten darauf hin, dass die Zuwächse mit mehr Volumen weiter steigen, wenn auch abnehmend (Pelland et al., 2024).",
@@ -638,19 +638,19 @@ T = {
         "Die Forschung zu Deloads ist begrenzt und beruht vor allem auf Trainererfahrung und Expertenkonsens. Eine kurze, geplante Reduktion der Last ist ein gängiger, risikoarmer Weg, Ermüdung zu steuern und wieder Fortschritte zu machen.",
         "La recherche sur les décharges est limitée et repose surtout sur l’expérience des entraîneurs et le consensus d’experts. Une courte baisse de charge planifiée est un moyen courant et peu risqué de gérer la fatigue et de relancer la progression.",
         "La investigación sobre descargas es limitada y se basa sobre todo en la experiencia de entrenadores y el consenso de expertos. Una bajada de carga breve y planificada es una forma habitual y de bajo riesgo de gestionar la fatiga y retomar el progreso."),
-    "If you miss the bottom of your rep range twice in a row at the same weight, Liftbook suggests about 5 % less. If your estimated 1RM doesn't improve over 3 sessions at the same weight, it suggests a deload of about 10 %.": (
-        "Verfehlst du zweimal in Folge mit demselben Gewicht das untere Ende deines Wiederholungsbereichs, schlägt Liftbook etwa 5 % weniger vor. Verbessert sich dein geschätztes 1RM über 3 Einheiten mit demselben Gewicht nicht, schlägt es einen Deload von etwa 10 % vor.",
-        "Si vous n’atteignez pas le bas de votre plage deux fois de suite à la même charge, Liftbook propose environ 5 % de moins. Si votre 1RM estimé ne progresse pas en 3 séances à la même charge, il propose une décharge d’environ 10 %.",
-        "Si no llegas al mínimo de tu rango dos veces seguidas con el mismo peso, Liftbook sugiere un 5 % menos aproximadamente. Si tu 1RM estimado no mejora en 3 sesiones con el mismo peso, sugiere una descarga de un 10 % aproximadamente."),
+    "If you miss the bottom of your rep range twice in a row at the same weight, Blovik suggests about 5 % less. If your estimated 1RM doesn't improve over 3 sessions at the same weight, it suggests a deload of about 10 %.": (
+        "Verfehlst du zweimal in Folge mit demselben Gewicht das untere Ende deines Wiederholungsbereichs, schlägt Blovik etwa 5 % weniger vor. Verbessert sich dein geschätztes 1RM über 3 Einheiten mit demselben Gewicht nicht, schlägt es einen Deload von etwa 10 % vor.",
+        "Si vous n’atteignez pas le bas de votre plage deux fois de suite à la même charge, Blovik propose environ 5 % de moins. Si votre 1RM estimé ne progresse pas en 3 séances à la même charge, il propose une décharge d’environ 10 %.",
+        "Si no llegas al mínimo de tu rango dos veces seguidas con el mismo peso, Blovik sugiere un 5 % menos aproximadamente. Si tu 1RM estimado no mejora en 3 sesiones con el mismo peso, sugiere una descarga de un 10 % aproximadamente."),
     "Bodyweight and assisted exercises": ("Körpergewichts- und unterstützte Übungen", "Exercices au poids du corps et assistés", "Ejercicios con peso corporal y asistidos"),
     "In bodyweight exercises you lift part of your own body. In a standard push-up the hands support about 64 % of body weight; with knees down about 49 %, with hands raised about 41–55 %, and with feet raised about 70–74 % (Ebben et al., 2011). Pull-ups and dips lift close to your whole body weight. On an assisted machine, the load is your body weight minus the assistance.": (
         "Bei Körpergewichtsübungen hebst du einen Teil deines eigenen Körpers. Bei einem normalen Liegestütz tragen die Hände etwa 64 % des Körpergewichts, auf den Knien etwa 49 %, mit erhöhten Händen etwa 41–55 % und mit erhöhten Füßen etwa 70–74 % (Ebben et al., 2011). Bei Klimmzügen und Dips hebst du fast dein ganzes Körpergewicht. An einer Unterstützungsmaschine ist die Last dein Körpergewicht minus die Unterstützung.",
         "Dans les exercices au poids du corps, vous soulevez une partie de votre propre corps. Dans une pompe classique, les mains supportent environ 64 % du poids du corps ; sur les genoux environ 49 %, mains surélevées environ 41 à 55 %, et pieds surélevés environ 70 à 74 % (Ebben et al., 2011). Les tractions et les dips soulèvent presque tout le poids du corps. Sur une machine d’assistance, la charge est votre poids moins l’assistance.",
         "En los ejercicios con peso corporal levantas parte de tu propio cuerpo. En una flexión normal, las manos soportan alrededor del 64 % del peso corporal; con las rodillas apoyadas, un 49 %; con las manos elevadas, un 41–55 %, y con los pies elevados, un 70–74 % (Ebben et al., 2011). En dominadas y fondos levantas casi todo tu peso. En una máquina de asistencia, la carga es tu peso corporal menos la asistencia."),
-    "Bodyweight exercises count your body weight × that share plus any added weight; assisted exercises count body weight × share minus the assistance. That makes estimated 1RM, volume and records comparable to weighted lifts. Progress on assisted exercises means less assistance; at zero, Liftbook suggests switching to the unassisted version. Log your body weight in Settings; each set remembers the body weight it was done at.": (
-        "Körpergewichtsübungen zählen dein Körpergewicht × diesen Anteil plus Zusatzgewicht; unterstützte Übungen Körpergewicht × Anteil minus die Unterstützung. So sind geschätztes 1RM, Volumen und Rekorde mit Gewichtsübungen vergleichbar. Fortschritt bei unterstützten Übungen heißt weniger Unterstützung; bei null schlägt Liftbook die Variante ohne Unterstützung vor. Trag dein Körpergewicht in den Einstellungen ein; jeder Satz merkt sich das Körpergewicht, mit dem er gemacht wurde.",
-        "Les exercices au poids du corps comptent votre poids × cette part plus le lest éventuel ; les exercices assistés comptent poids × part moins l’assistance. Le 1RM estimé, le volume et les records sont ainsi comparables aux exercices avec charges. Progresser sur un exercice assisté signifie réduire l’assistance ; à zéro, Liftbook propose de passer à la version sans assistance. Enregistrez votre poids dans Réglages ; chaque série garde en mémoire le poids du corps du moment.",
-        "Los ejercicios con peso corporal cuentan tu peso × esa proporción más el lastre; los asistidos, peso × proporción menos la asistencia. Así, el 1RM estimado, el volumen y los récords son comparables a los ejercicios con pesas. Progresar en un ejercicio asistido significa menos asistencia; al llegar a cero, Liftbook sugiere pasar a la versión sin asistencia. Registra tu peso en Ajustes; cada serie recuerda el peso corporal con el que se hizo."),
+    "Bodyweight exercises count your body weight × that share plus any added weight; assisted exercises count body weight × share minus the assistance. That makes estimated 1RM, volume and records comparable to weighted lifts. Progress on assisted exercises means less assistance; at zero, Blovik suggests switching to the unassisted version. Log your body weight in Settings; each set remembers the body weight it was done at.": (
+        "Körpergewichtsübungen zählen dein Körpergewicht × diesen Anteil plus Zusatzgewicht; unterstützte Übungen Körpergewicht × Anteil minus die Unterstützung. So sind geschätztes 1RM, Volumen und Rekorde mit Gewichtsübungen vergleichbar. Fortschritt bei unterstützten Übungen heißt weniger Unterstützung; bei null schlägt Blovik die Variante ohne Unterstützung vor. Trag dein Körpergewicht in den Einstellungen ein; jeder Satz merkt sich das Körpergewicht, mit dem er gemacht wurde.",
+        "Les exercices au poids du corps comptent votre poids × cette part plus le lest éventuel ; les exercices assistés comptent poids × part moins l’assistance. Le 1RM estimé, le volume et les records sont ainsi comparables aux exercices avec charges. Progresser sur un exercice assisté signifie réduire l’assistance ; à zéro, Blovik propose de passer à la version sans assistance. Enregistrez votre poids dans Réglages ; chaque série garde en mémoire le poids du corps du moment.",
+        "Los ejercicios con peso corporal cuentan tu peso × esa proporción más el lastre; los asistidos, peso × proporción menos la asistencia. Así, el 1RM estimado, el volumen y los récords son comparables a los ejercicios con pesas. Progresar en un ejercicio asistido significa menos asistencia; al llegar a cero, Blovik sugiere pasar a la versión sin asistencia. Registra tu peso en Ajustes; cada serie recuerda el peso corporal con el que se hizo."),
     "Supersets": ("Supersätze", "Supersets", "Superseries"),
     "Doing two exercises back to back (a superset) shortens sessions while keeping the work done similar, but it feels harder and causes more fatigue (Weakley et al., 2017). Pairing exercises for different muscles, such as a press with a row, avoids tiring the same muscle twice.": (
         "Zwei Übungen direkt hintereinander (ein Supersatz) verkürzen das Training bei ähnlicher Arbeitsleistung, fühlen sich aber härter an und ermüden stärker (Weakley et al., 2017). Kombinierst du Übungen für verschiedene Muskeln, etwa Drücken mit Rudern, ermüdest du nicht zweimal denselben Muskel.",
@@ -706,14 +706,14 @@ T.update({
     # Privacy section in Settings
     "Privacy": ("Datenschutz", "Confidentialité", "Privacidad"),
     "Your data stays with you": ("Deine Daten bleiben bei dir", "Vos données restent chez vous", "Tus datos se quedan contigo"),
-    "Liftbook has no account, no ads and no tracking, and it never connects to the internet. Your workouts stay on this iPhone, your Apple Watch and, if you turn it on, in Apple Health. Nothing is sent to us or anyone else.": (
-        "Liftbook hat kein Konto, keine Werbung und kein Tracking und verbindet sich nie mit dem Internet. Deine Trainings bleiben auf diesem iPhone, deiner Apple Watch und – wenn du es aktivierst – in Apple Health. Nichts wird an uns oder andere gesendet.",
-        "Liftbook n’a ni compte, ni publicité, ni suivi, et ne se connecte jamais à Internet. Vos séances restent sur cet iPhone, votre Apple Watch et, si vous l’activez, dans Santé. Rien n’est envoyé, ni à nous ni à personne d’autre.",
-        "Liftbook no tiene cuenta, ni anuncios, ni seguimiento, y nunca se conecta a internet. Tus entrenamientos se quedan en este iPhone, tu Apple Watch y, si lo activas, en Salud. No se envía nada ni a nosotros ni a nadie."),
-    "You can check this yourself: turn on the App Privacy Report in Settings → Privacy & Security. Liftbook won't appear with any website or server.": (
-        "Du kannst das selbst prüfen: Aktiviere den App-Datenschutzbericht unter Einstellungen → Datenschutz & Sicherheit. Liftbook taucht dort mit keiner Website und keinem Server auf.",
-        "Vous pouvez le vérifier : activez le Rapport de confidentialité des apps dans Réglages → Confidentialité et sécurité. Liftbook n’y apparaîtra avec aucun site ni serveur.",
-        "Puedes comprobarlo: activa el Informe de privacidad de la app en Ajustes → Privacidad y seguridad. Liftbook no aparecerá con ningún sitio web ni servidor."),
+    "Blovik has no account, no ads and no tracking, and it never connects to the internet. Your workouts stay on this iPhone, your Apple Watch and, if you turn it on, in Apple Health. Nothing is sent to us or anyone else.": (
+        "Blovik hat kein Konto, keine Werbung und kein Tracking und verbindet sich nie mit dem Internet. Deine Trainings bleiben auf diesem iPhone, deiner Apple Watch und – wenn du es aktivierst – in Apple Health. Nichts wird an uns oder andere gesendet.",
+        "Blovik n’a ni compte, ni publicité, ni suivi, et ne se connecte jamais à Internet. Vos séances restent sur cet iPhone, votre Apple Watch et, si vous l’activez, dans Santé. Rien n’est envoyé, ni à nous ni à personne d’autre.",
+        "Blovik no tiene cuenta, ni anuncios, ni seguimiento, y nunca se conecta a internet. Tus entrenamientos se quedan en este iPhone, tu Apple Watch y, si lo activas, en Salud. No se envía nada ni a nosotros ni a nadie."),
+    "You can check this yourself: turn on the App Privacy Report in Settings → Privacy & Security. Blovik won't appear with any website or server.": (
+        "Du kannst das selbst prüfen: Aktiviere den App-Datenschutzbericht unter Einstellungen → Datenschutz & Sicherheit. Blovik taucht dort mit keiner Website und keinem Server auf.",
+        "Vous pouvez le vérifier : activez le Rapport de confidentialité des apps dans Réglages → Confidentialité et sécurité. Blovik n’y apparaîtra avec aucun site ni serveur.",
+        "Puedes comprobarlo: activa el Informe de privacidad de la app en Ajustes → Privacidad y seguridad. Blovik no aparecerá con ningún sitio web ni servidor."),
     # Current-set panel in the workout logger
     "Now": ("Jetzt", "En cours", "Ahora"),
     "Shows the current set": ("Zeigt den aktuellen Satz", "Affiche la série en cours", "Muestra la serie actual"),
@@ -729,16 +729,16 @@ T.update({
     "Apple Watch": ("Apple Watch", "Apple Watch", "Apple Watch"),
     "Open on Apple Watch": ("Auf der Apple Watch öffnen", "Ouvrir sur l’Apple Watch", "Abrir en el Apple Watch"),
     "Heart rate %lld beats per minute": ("Herzfrequenz %lld Schläge pro Minute", "Fréquence cardiaque %lld battements par minute", "Frecuencia cardiaca %lld latidos por minuto"),
-    "Starting a workout on your iPhone opens Liftbook on your watch, so you can check off sets there and see your heart rate. Workouts tracked on the watch are saved to Health with heart rate and calories.": (
-        "Wenn du auf dem iPhone ein Training startest, öffnet sich Liftbook auf deiner Watch. Dort kannst du Sätze abhaken und deine Herzfrequenz sehen. Auf der Watch aufgezeichnete Trainings werden mit Herzfrequenz und Kalorien in Health gesichert.",
-        "Lorsque vous commencez une séance sur l’iPhone, Liftbook s’ouvre sur votre montre : vous pouvez y cocher vos séries et voir votre fréquence cardiaque. Les séances suivies sur la montre sont enregistrées dans Santé avec la fréquence cardiaque et les calories.",
-        "Al empezar un entrenamiento en el iPhone, Liftbook se abre en tu reloj para que puedas marcar las series y ver tu frecuencia cardiaca. Los entrenamientos registrados en el reloj se guardan en Salud con la frecuencia cardiaca y las calorías."),
+    "Starting a workout on your iPhone opens Blovik on your watch, so you can check off sets there and see your heart rate. Workouts tracked on the watch are saved to Health with heart rate and calories.": (
+        "Wenn du auf dem iPhone ein Training startest, öffnet sich Blovik auf deiner Watch. Dort kannst du Sätze abhaken und deine Herzfrequenz sehen. Auf der Watch aufgezeichnete Trainings werden mit Herzfrequenz und Kalorien in Health gesichert.",
+        "Lorsque vous commencez une séance sur l’iPhone, Blovik s’ouvre sur votre montre : vous pouvez y cocher vos séries et voir votre fréquence cardiaque. Les séances suivies sur la montre sont enregistrées dans Santé avec la fréquence cardiaque et les calories.",
+        "Al empezar un entrenamiento en el iPhone, Blovik se abre en tu reloj para que puedas marcar las series y ver tu frecuencia cardiaca. Los entrenamientos registrados en el reloj se guardan en Salud con la frecuencia cardiaca y las calorías."),
 })
 
 # Apple Watch app. Keys the phone also uses (Done, Rest, Skip…) come from T and P.
 WATCH = {
     "--": None,
-    "Liftbook": None,
+    "Blovik": None,
     "%lld kcal": ("%lld kcal", "%lld kcal", "%lld kcal"),
     "reps": ("Wdh.", "rép.", "reps"),
     "Warm-up": ("Aufwärmen", "Échauffement", "Calentamiento"),
@@ -752,10 +752,10 @@ WATCH = {
     "Starting…": ("Wird gestartet …", "Démarrage…", "Iniciando…"),
     "Next: %@": ("Als Nächstes: %@", "Ensuite : %@", "Siguiente: %@"),
     "Reps left in that set?": ("Wdh. in Reserve?", "Rép. en réserve ?", "¿Reps en reserva?"),
-    "Open Liftbook on your iPhone to connect.": (
-        "Öffne Liftbook auf deinem iPhone, um eine Verbindung herzustellen.",
-        "Ouvrez Liftbook sur votre iPhone pour vous connecter.",
-        "Abre Liftbook en tu iPhone para conectarte."),
+    "Open Blovik on your iPhone to connect.": (
+        "Öffne Blovik auf deinem iPhone, um eine Verbindung herzustellen.",
+        "Ouvrez Blovik sur votre iPhone pour vous connecter.",
+        "Abre Blovik en tu iPhone para conectarte."),
     "Unchecked sets are removed and the workout is saved.": (
         "Nicht abgehakte Sätze werden entfernt und das Training wird gesichert.",
         "Les séries non cochées sont supprimées et la séance est enregistrée.",
@@ -768,15 +768,15 @@ WATCH = {
 
 WATCH_INFOPLIST = {
     "NSHealthShareUsageDescription": (
-        "Liftbook reads your heart rate and calories during a workout to show them on your watch and iPhone.",
-        "Liftbook liest während eines Trainings deine Herzfrequenz und Kalorien, um sie auf deiner Watch und deinem iPhone anzuzeigen.",
-        "Liftbook lit votre fréquence cardiaque et vos calories pendant une séance pour les afficher sur votre montre et votre iPhone.",
-        "Liftbook lee tu frecuencia cardiaca y tus calorías durante un entrenamiento para mostrarlas en tu reloj y en tu iPhone."),
+        "Blovik reads your heart rate and calories during a workout to show them on your watch and iPhone.",
+        "Blovik liest während eines Trainings deine Herzfrequenz und Kalorien, um sie auf deiner Watch und deinem iPhone anzuzeigen.",
+        "Blovik lit votre fréquence cardiaque et vos calories pendant une séance pour les afficher sur votre montre et votre iPhone.",
+        "Blovik lee tu frecuencia cardiaca y tus calorías durante un entrenamiento para mostrarlas en tu reloj y en tu iPhone."),
     "NSHealthUpdateUsageDescription": (
-        "Liftbook saves your workouts as strength training, with heart rate and calories, to Apple Health.",
-        "Liftbook sichert deine Trainings als Krafttraining mit Herzfrequenz und Kalorien in Health.",
-        "Liftbook enregistre vos séances comme musculation, avec fréquence cardiaque et calories, dans Santé.",
-        "Liftbook guarda tus entrenamientos como fuerza, con frecuencia cardiaca y calorías, en Salud."),
+        "Blovik saves your workouts as strength training, with heart rate and calories, to Apple Health.",
+        "Blovik sichert deine Trainings als Krafttraining mit Herzfrequenz und Kalorien in Health.",
+        "Blovik enregistre vos séances comme musculation, avec fréquence cardiaque et calories, dans Santé.",
+        "Blovik guarda tus entrenamientos como fuerza, con frecuencia cardiaca y calorías, en Salud."),
 }
 
 # Lock Screen / Dynamic Island strings (widget extension).
@@ -791,13 +791,13 @@ WIDGET = {
 # Info.plist strings.
 INFOPLIST = {
     "NSHealthShareUsageDescription": (
-        "Liftbook reads your body weight to calculate the load of bodyweight exercises such as pull-ups and dips.",
-        "Liftbook liest dein Körpergewicht, um die Last bei Körpergewichtsübungen wie Klimmzügen und Dips zu berechnen.",
-        "Liftbook lit votre poids pour calculer la charge des exercices au poids du corps comme les tractions et les dips.",
-        "Liftbook lee tu peso corporal para calcular la carga de ejercicios como dominadas y fondos."),
+        "Blovik reads your body weight to calculate the load of bodyweight exercises such as pull-ups and dips.",
+        "Blovik liest dein Körpergewicht, um die Last bei Körpergewichtsübungen wie Klimmzügen und Dips zu berechnen.",
+        "Blovik lit votre poids pour calculer la charge des exercices au poids du corps comme les tractions et les dips.",
+        "Blovik lee tu peso corporal para calcular la carga de ejercicios como dominadas y fondos."),
     "NSHealthUpdateUsageDescription": (
-        "Liftbook saves your finished workouts as strength training, and your logged body weight, to Apple Health.",
-        "Liftbook sichert deine abgeschlossenen Trainings als Krafttraining sowie dein eingetragenes Körpergewicht in Health.",
-        "Liftbook enregistre vos séances terminées comme musculation, ainsi que votre poids, dans Santé.",
-        "Liftbook guarda tus entrenamientos terminados como fuerza, y tu peso corporal registrado, en Salud."),
+        "Blovik saves your finished workouts as strength training, and your logged body weight, to Apple Health.",
+        "Blovik sichert deine abgeschlossenen Trainings als Krafttraining sowie dein eingetragenes Körpergewicht in Health.",
+        "Blovik enregistre vos séances terminées comme musculation, ainsi que votre poids, dans Santé.",
+        "Blovik guarda tus entrenamientos terminados como fuerza, y tu peso corporal registrado, en Salud."),
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds Liftbook's String Catalogs (.xcstrings) from the translation tables.
+"""Builds Blovik's String Catalogs (.xcstrings) from the translation tables.
 
 Usage (from the project root, after a build so the extracted strings exist):
     python3 Localization/make_catalogs.py build/DerivedData
@@ -7,12 +7,12 @@ Usage (from the project root, after a build so the extracted strings exist):
 It reads the strings the Swift compiler extracted (*.stringsdata, needs
 SWIFT_EMIT_LOC_STRINGS = YES), checks that every one has a translation and that
 each translation uses the same placeholders, then writes:
-    Liftbook/Localizable.xcstrings         app UI
-    Liftbook/Exercises.xcstrings           built-in exercise names
-    Liftbook/InfoPlist.xcstrings           permission texts
-    LiftbookWidgets/Localizable.xcstrings  Lock Screen / Dynamic Island
-    LiftbookWatch/Localizable.xcstrings    Apple Watch app
-    LiftbookWatch/InfoPlist.xcstrings      Apple Watch permission texts
+    Blovik/Localizable.xcstrings         app UI
+    Blovik/Exercises.xcstrings           built-in exercise names
+    Blovik/InfoPlist.xcstrings           permission texts
+    BlovikWidgets/Localizable.xcstrings  Lock Screen / Dynamic Island
+    BlovikWatch/Localizable.xcstrings    Apple Watch app
+    BlovikWatch/InfoPlist.xcstrings      Apple Watch permission texts
 """
 import glob
 import json
@@ -62,7 +62,7 @@ def typography(lang, text):
 
 def extracted_keys(derived):
     pattern = os.path.join(derived, "Build/Intermediates.noindex/*.build/*/*.build/Objects-normal/*/*.stringsdata")
-    result = {"Liftbook": {}, "LiftbookWidgets": {}, "LiftbookWatch": {}}
+    result = {"Blovik": {}, "BlovikWidgets": {}, "BlovikWatch": {}}
     for path in glob.glob(pattern):
         target = path.split(os.sep)[-4].replace(".build", "")
         if target not in result:
@@ -148,21 +148,21 @@ def write(path, data):
 def main():
     derived = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "build/DerivedData")
     extracted = extracted_keys(derived)
-    if not extracted["Liftbook"]:
+    if not extracted["Blovik"]:
         raise SystemExit("No extracted strings found. Build the app first.")
     problems = []
 
-    app_keys = set(extracted["Liftbook"])
+    app_keys = set(extracted["Blovik"])
     unused = sorted((set(T) | set(P)) - app_keys)
-    app = catalog(app_keys, extracted["Liftbook"], problems, "Localizable")
+    app = catalog(app_keys, extracted["Blovik"], problems, "Localizable")
 
-    widget_keys = set(extracted["LiftbookWidgets"])
+    widget_keys = set(extracted["BlovikWidgets"])
     missing_widget = widget_keys - set(WIDGET)
     problems += [f"Widget: no translation for {key!r}" for key in sorted(missing_widget)]
     widget = simple_catalog({k: v for k, v in WIDGET.items() if k in widget_keys}, "Rest timer on the Lock Screen and in the Dynamic Island", problems, "Widget")
 
     catalog_names = set()
-    swift = open(os.path.join(ROOT, "Liftbook/Data/ExerciseCatalog.swift"), encoding="utf-8").read()
+    swift = open(os.path.join(ROOT, "Blovik/Data/ExerciseCatalog.swift"), encoding="utf-8").read()
     catalog_names = set(re.findall(r'\be\("([^"]+)"', swift))
     problems += [f"Exercises: no translation for {name!r}" for name in sorted(catalog_names - set(N))]
     problems += [f"Exercises: {name!r} is not in the catalog" for name in sorted(set(N) - catalog_names)]
@@ -170,21 +170,21 @@ def main():
 
     info = simple_catalog(INFOPLIST, "Permission text shown by iOS", problems, "InfoPlist", with_source=True)
 
-    watch_keys = set(extracted["LiftbookWatch"])
-    watch = catalog(watch_keys, extracted["LiftbookWatch"], problems, "Watch", extra=WATCH)
+    watch_keys = set(extracted["BlovikWatch"])
+    watch = catalog(watch_keys, extracted["BlovikWatch"], problems, "Watch", extra=WATCH)
     watch_info = simple_catalog(WATCH_INFOPLIST, "Permission text shown by watchOS", problems, "WatchInfoPlist", with_source=True)
 
     if problems:
         print("\n".join(problems))
         raise SystemExit(f"{len(problems)} problem(s); nothing written.")
 
-    write("Liftbook/Localizable.xcstrings", app)
-    write("Liftbook/Exercises.xcstrings", exercises)
-    write("Liftbook/InfoPlist.xcstrings", info)
-    write("LiftbookWidgets/Localizable.xcstrings", widget)
+    write("Blovik/Localizable.xcstrings", app)
+    write("Blovik/Exercises.xcstrings", exercises)
+    write("Blovik/InfoPlist.xcstrings", info)
+    write("BlovikWidgets/Localizable.xcstrings", widget)
     if watch_keys:
-        write("LiftbookWatch/Localizable.xcstrings", watch)
-        write("LiftbookWatch/InfoPlist.xcstrings", watch_info)
+        write("BlovikWatch/Localizable.xcstrings", watch)
+        write("BlovikWatch/InfoPlist.xcstrings", watch_info)
     print(f"App: {len(app_keys)} strings, widget: {len(widget_keys)}, watch: {len(watch_keys)}, exercises: {len(N)}, Info.plist: {len(INFOPLIST)}.")
     if unused:
         print("Translated but no longer in the code (safe to delete from ui_strings.py):")

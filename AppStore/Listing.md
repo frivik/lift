@@ -1,4 +1,4 @@
-# Liftbook — App Store listing
+# Blovik — App Store listing
 
 Everything App Store Connect asks for, ready to paste. Character limits are Apple's.
 
@@ -6,17 +6,17 @@ Everything App Store Connect asks for, ready to paste. Character limits are Appl
 
 | Field | Value |
 |---|---|
-| Name (30) | Liftbook |
+| Name (30) | Blovik |
 | Subtitle (30) | Gym log with smart progression |
-| Bundle ID | app.liftbook.Liftbook |
-| SKU | liftbook-ios-1 |
+| Bundle ID | app.blovik.Blovik |
+| SKU | blovik-ios-1 |
 | Primary category | Health & Fitness |
 | Secondary category | Sports (optional) |
 | Price | Free (no in-app purchases) |
 | Version / build | 1.0 (1) |
 | Copyright | 2026 *the seller name of your developer account* |
-| Privacy policy URL | https://pianoreader.github.io/liftbook/privacy.html |
-| Support URL | https://pianoreader.github.io/liftbook/ |
+| Privacy policy URL | https://pianoreader.github.io/blovik/privacy.html |
+| Support URL | https://pianoreader.github.io/blovik/ |
 
 ## Promotional text (170)
 
@@ -24,7 +24,7 @@ Free, no account, no ads. Log every set in a tap — on your iPhone or Apple Wat
 
 ## Description (4000)
 
-Liftbook is a free strength-training log that tells you what to lift next.
+Blovik is a free strength-training log that tells you what to lift next.
 
 LOG FAST
 • Over 200 exercises: barbell, dumbbell, machine, cable and bodyweight, including assisted pull-ups and dips
@@ -51,7 +51,7 @@ APPLE WATCH
 
 YOUR DATA STAYS WITH YOU
 • No account, no ads, no tracking
-• Liftbook never connects to the internet. Check it yourself in the App Privacy Report
+• Blovik never connects to the internet. Check it yourself in the App Privacy Report
 • Workouts can be saved to Apple Health
 • Back up to Files or export as CSV whenever you like
 
@@ -89,7 +89,7 @@ Already answered in the build (`ITSAppUsesNonExemptEncryption = NO`); App Store 
 
 ## Notes for App Review
 
-Liftbook works fully offline and needs no account or sign-in.
+Blovik works fully offline and needs no account or sign-in.
 To try it quickly: on the Train tab, tap "Start an empty workout" (or a routine after creating one),
 add an exercise, and check off sets. HealthKit is used only to save finished workouts and read body
 weight (both optional, under Settings → Apple Health). The Apple Watch app mirrors the workout started
