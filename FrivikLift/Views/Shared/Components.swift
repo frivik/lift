@@ -2,14 +2,15 @@ import SwiftUI
 import UIKit
 
 enum Theme {
-    static let plum = Color(red: 0.145, green: 0.085, blue: 0.225)
+    // Colours from the app icon: the sunrise sky (accent) and the headlands of the bay (plum).
+    static let plum = Color(red: 0.18, green: 0.078, blue: 0.188)            // 2E1430
     static var workoutGradient: LinearGradient {
-        LinearGradient(colors: [Color(red: 0.295, green: 0.18, blue: 0.405), plum],
+        LinearGradient(colors: [Color(red: 0.353, green: 0.118, blue: 0.235), plum],   // 5A1E3C → 2E1430
                        startPoint: .topLeading, endPoint: .bottomTrailing)
     }
 
-    static let accent = Color(red: 1.00, green: 0.40, blue: 0.24)
-    static let accentSecondary = Color(red: 1.00, green: 0.64, blue: 0.22)
+    static let accent = Color(red: 1.00, green: 0.478, blue: 0.271)          // FF7A45
+    static let accentSecondary = Color(red: 1.00, green: 0.655, blue: 0.369) // FFA75E, towards the icon's gold FFC56E
     static var gradient: LinearGradient {
         LinearGradient(colors: [accent, accentSecondary], startPoint: .topLeading, endPoint: .bottomTrailing)
     }
@@ -45,7 +46,7 @@ struct StatTile: View {
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(tint)
             Text(value)
-                .font(.title2.weight(.bold))
+                .font(.system(.title2, design: .rounded, weight: .bold))
                 .monospacedDigit()
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)

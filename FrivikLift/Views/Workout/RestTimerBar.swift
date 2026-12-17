@@ -75,7 +75,10 @@ struct RestBreak: View {
                                     .monospacedDigit().font(.system(size: 58, weight: .bold, design: .rounded))
                                     .lineLimit(1).minimumScaleFactor(0.5)
                             }
-                            FrivikLiftMascot(.breathe, size: 96)
+                            // The sun rises over the bay as the rest runs out.
+                            TimelineView(.periodic(from: start, by: 1)) { timeline in
+                                BayTile(time: .sunrise, rise: restProgress(at: timeline.date), size: 96)
+                            }
                         }
                         ProgressView(timerInterval: start...end, countsDown: true) {
                             EmptyView()
@@ -110,13 +113,19 @@ struct RestBreak: View {
                             .background(Theme.gradient, in: RoundedRectangle(cornerRadius: 18))
                     }.buttonStyle(.plain)
                 } else {
-                    FrivikLiftMascot(.cheer, size: 132)
+                    BayTile(time: .sunrise, sparkles: true, size: 132)
                     Text("All sets complete").font(.title2.bold())
                     Button("Finish Workout", action: finish).buttonStyle(.borderedProminent).controlSize(.large)
                     Button("Keep Training", action: skip)
                 }
             }.padding(20)
         }.background(Color(uiColor: .systemGroupedBackground))
+    }
+
+    private func restProgress(at date: Date) -> Double {
+        let total = end.timeIntervalSince(start)
+        guard total > 0 else { return 1 }
+        return min(1, max(0, date.timeIntervalSince(start) / total))
     }
 
     private func timeButton(_ title: LocalizedStringKey, seconds: TimeInterval) -> some View {

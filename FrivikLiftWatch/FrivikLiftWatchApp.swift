@@ -52,5 +52,5 @@ final class WatchAppDelegate: NSObject, WKApplicationDelegate {
 }
 
 enum WatchTheme {
-    static let accent = Color(red: 1.00, green: 0.40, blue: 0.24)
+    static let accent = Color(red: 1.00, green: 0.478, blue: 0.271)  // FF7A45, the icon's sunrise sky
 }

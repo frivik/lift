@@ -78,7 +78,7 @@ struct ExerciseRestControl: View {
             )).font(.headline)
             if exercise.restOverride != nil {
                 Stepper(value: Binding(get: { seconds }, set: { update($0) }), in: 30...600, step: 15) {
-                    Text(Fmt.clock(seconds: seconds)).font(.title2.bold()).monospacedDigit()
+                    Text(Fmt.clock(seconds: seconds)).font(.system(.title2, design: .rounded, weight: .bold)).monospacedDigit()
                 }
             } else {
                 LabeledContent("Rest timer", value: Fmt.clock(seconds: fallback)).foregroundStyle(.secondary)

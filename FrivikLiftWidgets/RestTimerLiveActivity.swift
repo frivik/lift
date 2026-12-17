@@ -9,7 +9,7 @@ struct FrivikLiftWidgetsBundle: WidgetBundle {
     }
 }
 
-private let accent = Color(red: 1.00, green: 0.40, blue: 0.24)
+private let accent = Color(red: 1.00, green: 0.478, blue: 0.271)  // FF7A45, the icon's sunrise sky
 
 /// Rest countdown on the Lock Screen and in the Dynamic Island. The countdown text and
 /// progress bar are rendered by the system from the end date, so they stay accurate
@@ -19,7 +19,7 @@ struct RestTimerLiveActivity: Widget {
     var body: some WidgetConfiguration {
         ActivityConfiguration(for: RestTimerAttributes.self) { context in
             LockScreenView(context: context)
-                .activityBackgroundTint(Color.black.opacity(0.75))
+                .activityBackgroundTint(Color(red: 0.18, green: 0.078, blue: 0.188).opacity(0.85))  // the icon's headland plum
                 .activitySystemActionForegroundColor(.white)
         } dynamicIsland: { context in
             DynamicIsland {

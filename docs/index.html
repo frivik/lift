@@ -6,7 +6,7 @@
 <link rel="icon" href="icon.png">
 <title>Frivik Lift – Free gym log with smart progression</title>
 <style>
-  :root { color-scheme: light dark; --accent: #ff6b35; }
+  :root { color-scheme: light dark; --accent: #e8602a; }
   body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
   h1 { font-size: 40px; margin: 0; }
   h2 { font-size: 20px; margin: 36px 0 8px; }
@@ -14,12 +14,28 @@
   .muted { color: #888; }
   a { color: var(--accent); }
   ul { padding-left: 20px; }
+  .bay { position: relative; overflow: hidden; border-radius: 28px; padding: 28px 28px 96px; margin-bottom: 28px;
+         background: linear-gradient(#ff7a45, #ffc56e); color: #2e1430; }
+  .bay img { border-radius: 22px; display: block; margin-bottom: 14px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  .bay svg { position: absolute; left: 0; bottom: 0; width: 100%; height: 80px; }
+  .bay .lead { opacity: .9; }
+  .family { display: flex; gap: 16px; align-items: center; text-decoration: none; color: inherit; padding: 14px; border-radius: 18px; background: rgba(127,127,127,.1); }
+  .family img { border-radius: 14px; flex: none; }
+  .family strong { color: var(--accent); }
 </style>
 </head>
 <body>
-<img src="icon.png" width="96" height="96" alt="" style="border-radius:22px;display:block;margin-bottom:16px">
-<h1>Frivik Lift</h1>
-<p class="lead">A free strength-training log for iPhone and Apple Watch that tells you what to lift next.</p>
+<header class="bay">
+  <img src="icon.png" width="96" height="96" alt="">
+  <h1>Frivik Lift</h1>
+  <p class="lead">A free strength-training log for iPhone and Apple Watch that tells you what to lift next.</p>
+  <svg viewBox="0 0 680 80" preserveAspectRatio="none" aria-hidden="true">
+    <rect y="22" width="680" height="58" fill="#c2475a"/>
+    <g fill="#fff1c9" opacity=".55"><rect x="290" y="36" width="100" height="6"/><rect x="305" y="50" width="70" height="6"/><rect x="318" y="64" width="44" height="6"/></g>
+    <path d="M0 0 C60 4 80 22 130 32 C90 50 50 70 0 80 Z" fill="#5a1e3c"/>
+    <path d="M680 12 C620 14 600 30 560 42 C600 58 640 74 680 80 Z" fill="#5a1e3c"/>
+  </svg>
+</header>
 
 <ul>
   <li>Over 200 exercises, routines, supersets, warm-ups and a rest timer</li>
@@ -37,5 +53,12 @@
 
 <h2>Open source</h2>
 <p>The full source code is on <a href="https://github.com/frivik/lift">GitHub</a> under the MIT license.</p>
+
+<h2>More free Frivik apps</h2>
+<p>Frivik is a small family of free, open-source apps with no accounts, ads or tracking. Each one is the same bay at its own time of day.</p>
+<a class="family" href="https://frivik.github.io/sleep/">
+  <img src="https://frivik.github.io/sleep/icon.png" width="64" height="64" alt="">
+  <span><strong>Frivik Sleep</strong><br>Sleep and recovery scores from your Apple Watch, plus a sauna and cold plunge log.</span>
+</a>
 </body>
 </html>

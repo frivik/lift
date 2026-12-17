@@ -43,7 +43,7 @@ struct WorkoutSummary: View {
                             }
                         }
                         Spacer(minLength: 0)
-                        FrivikLiftMascot(hasRecord ? .cheer : .curl, size: 84)
+                        BayTile(time: .sunrise, sparkles: hasRecord, size: 84)
                     }
                     .foregroundStyle(.white).padding(18)
                     .background(Theme.workoutGradient, in: RoundedRectangle(cornerRadius: 24))

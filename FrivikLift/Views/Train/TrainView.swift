@@ -25,14 +25,6 @@ struct TrainView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
-                    HStack {
-                        Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
-                            .font(.subheadline.weight(.medium))
-                            .foregroundStyle(.secondary)
-                        Spacer()
-                        FrivikLiftMascot(weeklyGoalReached ? .medal : .curl, size: 60)
-                    }
-
                     if let active = activeWorkouts.first {
                         resumeCard(active)
                     } else if let next = nextRoutine {
@@ -57,6 +49,8 @@ struct TrainView: View {
             }
             .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("Train")
+            // The start screen goes straight to the workout; the title only labels the back button.
+            .toolbar(.hidden, for: .navigationBar)
             .onAppear {
                 if !introComplete && routines.isEmpty && finished.isEmpty && activeWorkouts.isEmpty {
                     plans = true
@@ -70,11 +64,6 @@ struct TrainView: View {
                 RoutineEditorView(routine: nil)
             }
         }
-    }
-
-    private var weeklyGoalReached: Bool {
-        let start = TrainingAnalytics.weekStart(for: .now)
-        return finished.prefix(weeklyTarget).filter { $0.startedAt >= start }.count >= weeklyTarget
     }
 
     private var nextRoutine: Routine? {
