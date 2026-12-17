@@ -1,4 +1,4 @@
-// Draws the Blovik app icon: a one-eyed blob lifting a small barbell.
+// Draws the Frivik Lift app icon: a one-eyed blob lifting a small barbell.
 // Run: swift AppStore/Logo/make_icon.swift <output.png> [size]
 import CoreGraphics
 import Foundation

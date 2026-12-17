@@ -1,0 +1,64 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSHealthShareUsageDescription": {
+      "comment": "Permission text shown by iOS",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift liest dein Körpergewicht, um die Last bei Körpergewichtsübungen wie Klimmzügen und Dips zu berechnen. Auf Wunsch liest Frivik Lift Schlaf, Herzfrequenzvariabilität und Ruhepuls für die Regenerationsansicht."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift reads your body weight to calculate the load of bodyweight exercises such as pull-ups and dips. Optionally, it reads sleep, heart rate variability and resting heart rate to show recovery data."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift lee tu peso corporal para calcular la carga de ejercicios como dominadas y fondos. Opcionalmente, Frivik Lift lee el sueño, la variabilidad de la frecuencia cardiaca y el pulso en reposo para mostrar la recuperación."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift lit votre poids pour calculer la charge des exercices au poids du corps comme les tractions et les dips. En option, Frivik Lift lit le sommeil, la variabilité de la fréquence cardiaque et la fréquence au repos pour afficher la récupération."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "comment": "Permission text shown by iOS",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift sichert deine abgeschlossenen Trainings als Krafttraining sowie dein eingetragenes Körpergewicht in Health."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift saves your finished workouts as strength training, and your logged body weight, to Apple Health."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift guarda tus entrenamientos terminados como fuerza, y tu peso corporal registrado, en Salud."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frivik Lift enregistre vos séances terminées comme musculation, ainsi que votre poids, dans Santé."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

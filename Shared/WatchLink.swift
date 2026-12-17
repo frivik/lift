@@ -32,7 +32,7 @@ enum WatchLink {
 
 struct WatchState: Codable, Equatable {
     var sentAt: Date
-    /// Highest command number the phone has handled; the watch drops pending commands up to it.
+    /// High-water mark for numbering. Delivery can be out of order.
     var ackSeq: Int
     /// "kg" or "lb".
     var unit: String
@@ -42,6 +42,12 @@ struct WatchState: Codable, Equatable {
     var routines: [WatchRoutine]
     /// The workout that ended most recently, so the watch can save or discard its Health workout.
     var ended: WatchEnded?
+
+    var acknowledged: [Int]? = nil
+
+    func confirms(_ sequence: Int) -> Bool {
+        acknowledged?.contains(sequence) ?? (sequence <= ackSeq)
+    }
 
     var isPounds: Bool { unit == "lb" }
 
@@ -74,6 +80,7 @@ struct WatchWorkout: Codable, Equatable {
     var exercises: [WatchExercise]
     var restStartedAt: Date?
     var restEndsAt: Date?
+    var restSetID: String? = nil
 
     var completedWorkingSets: Int {
         exercises.reduce(0) { $0 + $1.sets.filter { $0.isCompleted && !$0.isWarmup }.count }
@@ -105,6 +112,7 @@ struct WatchExercise: Codable, Equatable, Identifiable {
     /// False in the middle of a superset: go straight on to the next exercise.
     var restsAfter: Bool
     var sets: [WatchSet]
+    var smartRest: Bool? = nil
 }
 
 struct WatchSet: Codable, Equatable, Identifiable {
@@ -139,6 +147,7 @@ struct WatchCommand: Codable, Equatable {
 
     var seq: Int
     var kind: Kind
+    var workoutID: String? = nil
 }
 
 /// Live values from the watch's workout session. Sent only while the phone is reachable.
@@ -190,7 +199,10 @@ extension WatchWorkout {
             let set = exercise.sets[position.setIndex]
             if autoRest && (set.isWarmup || exercise.restsAfter) {
                 copy.restStartedAt = now
-                copy.restEndsAt = now.addingTimeInterval(TimeInterval(set.isWarmup ? 60 : exercise.restSeconds))
+                copy.restSetID = setID
+                let seconds = RestDuration.seconds(base: exercise.restSeconds, smart: exercise.smartRest == true,
+                                                  rir: set.rir, warmup: set.isWarmup)
+                copy.restEndsAt = now.addingTimeInterval(TimeInterval(seconds))
             } else if autoRest {
                 copy.restStartedAt = nil
                 copy.restEndsAt = nil
@@ -198,8 +210,16 @@ extension WatchWorkout {
         case let .uncompleteSet(setID):
             guard let position = position(ofSet: setID) else { break }
             copy.exercises[position.exerciseIndex].sets[position.setIndex].isCompleted = false
+            if restSetID == setID { copy.restStartedAt = nil; copy.restEndsAt = nil; copy.restSetID = nil }
         case let .setRIR(setID, rir):
             guard let position = position(ofSet: setID) else { break }
+            let exercise = exercises[position.exerciseIndex]
+            let set = exercise.sets[position.setIndex]
+            if restSetID == setID, let end = restEndsAt, end > now, exercise.smartRest == true, !set.isWarmup {
+                let old = RestDuration.seconds(base: exercise.restSeconds, smart: true, rir: set.rir)
+                let new = RestDuration.seconds(base: exercise.restSeconds, smart: true, rir: rir)
+                copy.restEndsAt = end.addingTimeInterval(TimeInterval(new - old))
+            }
             copy.exercises[position.exerciseIndex].sets[position.setIndex].rir = rir
         case let .addSet(exerciseID):
             guard let index = exercises.firstIndex(where: { $0.id == exerciseID }) else { break }
@@ -255,5 +275,14 @@ enum SetOrder {
             index = end
         }
         return nil
+    }
+}
+
+/// Shared by the phone timer and the watch's local preview while commands are in flight.
+enum RestDuration {
+    static func seconds(base: Int, smart: Bool, rir: Int?, warmup: Bool = false) -> Int {
+        if warmup { return 60 }
+        let adjustment = smart ? rir.map { (2 - min(4, max(0, $0))) * 15 } ?? 0 : 0
+        return min(600, max(30, base + adjustment))
     }
 }
