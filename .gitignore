@@ -16,5 +16,5 @@ xcuserdata/
 __pycache__/
 *.pyc
 
-# Icon concepts: regenerate with swift AppStore/Logo/family_concepts.swift AppStore/Logo/Family
-AppStore/Logo/Family/
+# Icon concepts: regenerate with swift Project/AppStore/Logo/family_concepts.swift Project/AppStore/Logo/Family
+Project/AppStore/Logo/Family/

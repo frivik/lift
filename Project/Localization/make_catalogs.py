@@ -2,7 +2,7 @@
 """Builds Frivik Lift's String Catalogs (.xcstrings) from the translation tables.
 
 Usage (from the project root, after a build so the extracted strings exist):
-    python3 Localization/make_catalogs.py build/DerivedData
+    python3 Project/Localization/make_catalogs.py build/DerivedData
 
 It reads the strings the Swift compiler extracted (*.stringsdata, needs
 SWIFT_EMIT_LOC_STRINGS = YES), checks that every one has a translation and that
@@ -21,7 +21,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
+ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 from ui_strings import T, P, WIDGET, INFOPLIST, WATCH, WATCH_INFOPLIST  # noqa: E402
 from exercise_names import N  # noqa: E402

@@ -1,6 +1,6 @@
 // Draws the Frivik app icons: a bay at a different time of day for each app.
 // Frivik Lift: sunrise, with a weight plate as the sun. Frivik Sleep: night, with a crescent moon.
-// Run: swift AppStore/Logo/make_icon.swift lift|sleep <output.png> [size] [light|dark|tinted]
+// Run: swift Project/AppStore/Logo/make_icon.swift lift|sleep <output.png> [size] [light|dark|tinted]
 // dark and tinted are the iOS home screen variants for Dark Mode and tinted icons.
 // The other Frivik themes and example apps are in family_concepts.swift.
 import CoreGraphics

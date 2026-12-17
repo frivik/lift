@@ -1,5 +1,5 @@
 // Draws icon concepts for the Frivik app family: 12 styles, each for Lift, Sleep and five example future apps.
-// Run: swift AppStore/Logo/family_concepts.swift <output-folder>
+// Run: swift Project/AppStore/Logo/family_concepts.swift <output-folder>
 // Writes one 1024 px PNG per icon and three comparison sheets (Frivik-family-1.png … -3.png).
 import CoreGraphics
 import CoreText

@@ -5,10 +5,10 @@
 A free, open-source strength-training log for iPhone and Apple Watch that tells you what to lift next.
 
 <p>
-  <img src="AppStore/Screenshots/iPhone-6.9/2-workout.png" width="200" alt="Logging a set">
-  <img src="AppStore/Screenshots/iPhone-6.9/5-advice.png" width="200" alt="Progression advice">
-  <img src="AppStore/Screenshots/iPhone-6.9/4-progress.png" width="200" alt="Progress">
-  <img src="AppStore/Screenshots/Watch-Ultra/1-set.png" width="150" alt="Apple Watch">
+  <img src="Project/AppStore/Screenshots/iPhone-6.9/2-workout.png" width="200" alt="Logging a set">
+  <img src="Project/AppStore/Screenshots/iPhone-6.9/5-advice.png" width="200" alt="Progression advice">
+  <img src="Project/AppStore/Screenshots/iPhone-6.9/4-progress.png" width="200" alt="Progress">
+  <img src="Project/AppStore/Screenshots/Watch-Ultra/1-set.png" width="150" alt="Apple Watch">
 </p>
 
 ## Features
@@ -66,8 +66,7 @@ xcodebuild test -project FrivikLift.xcodeproj -scheme Frivik Lift -destination '
 | `FrivikLiftWidgets/` | Widget and rest-timer Live Activity |
 | `Shared/` | Code shared by the app, watch and widget (watch sync protocol, set order) |
 | `FrivikLiftTests/` | Unit tests |
-| `Localization/` | Scripts that generate the String Catalogs (`python3 Localization/make_catalogs.py` after a build) |
-| `AppStore/` | Store listing text and screenshots |
+| `Project/` | Everything around the app: Info.plists and entitlements (`Config/`), String Catalog scripts (`Localization/`, run `python3 Project/Localization/make_catalogs.py build/DerivedData` after a build), store listing, screenshots and icon scripts (`AppStore/`) |
 | `docs/` | Website and privacy policy (GitHub Pages) |
 
 ## License
