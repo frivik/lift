@@ -160,8 +160,11 @@ struct ActiveWorkoutView: View {
             } message: {
                 Text(finishMessage)
             }
-            .confirmationDialog("Discard this workout?", isPresented: $confirmDiscard, titleVisibility: .visible) {
+            // An alert, not a confirmation dialog: opened from the info sheet's dismissal, the dialog
+            // came up as a popover without its background, its text over the workout screen.
+            .alert("Discard this workout?", isPresented: $confirmDiscard) {
                 Button("Discard Workout", role: .destructive) { discard() }
+                Button("Keep Training", role: .cancel) {}
             } message: {
                 Text("All sets logged in this workout will be deleted.")
             }
