@@ -13,7 +13,7 @@ Everything App Store Connect asks for, ready to paste. Character limits are Appl
 | Primary category | Health & Fitness |
 | Secondary category | Sports (optional) |
 | Price | Free (no in-app purchases) |
-| Version / build | 1.0 (1) |
+| Version / build | 1.0 (2) — raise the build number for every upload |
 | Copyright | 2026 *the seller name of your developer account* |
 | Privacy policy URL | https://frivik.github.io/lift/privacy.html |
 | Support URL | https://frivik.github.io/lift/ |
@@ -59,7 +59,9 @@ Free, forever. Available in English, German, French and Spanish.
 
 ## Keywords (100, comma-separated, no spaces needed)
 
-gym,workout,log,tracker,strength,weightlifting,progressive overload,sets,reps,rir,1rm,bodybuilding
+Words already in the name or subtitle (gym, log, lift) count anyway, so they're left out.
+
+workout,tracker,strength,weightlifting,progressive overload,sets,reps,rir,1rm,hypertrophy,barbell
 
 ## What's New (version 1.0)
 
@@ -69,7 +71,7 @@ First release.
 
 - iPhone (1206 × 2622, the size App Store Connect asks for): `Screenshots/iPhone-6.3/` — upload in file order.
   `Screenshots/iPhone-6.9/` has the full-size originals.
-- Apple Watch (422 × 514, Apple Watch Ultra 4): `Screenshots/Watch-Ultra/`. Older Series 6-size copies are in `Screenshots/Watch-368/`.
+- Apple Watch (422 × 514, Apple Watch Ultra 4): `Screenshots/Watch-Ultra/` — 3 shots: logging a set, rest timer, exercise list.
 
 ## App Privacy (the "nutrition label")
 

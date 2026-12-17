@@ -6,9 +6,9 @@ A free, open-source strength-training log for iPhone and Apple Watch that tells 
 
 <p>
   <img src="AppStore/Screenshots/iPhone-6.9/2-workout.png" width="200" alt="Logging a set">
-  <img src="AppStore/Screenshots/iPhone-6.9/4-advice.png" width="200" alt="Progression advice">
-  <img src="AppStore/Screenshots/iPhone-6.9/3-progress.png" width="200" alt="Progress">
-  <img src="AppStore/Screenshots/Watch/1-set.png" width="150" alt="Apple Watch">
+  <img src="AppStore/Screenshots/iPhone-6.9/5-advice.png" width="200" alt="Progression advice">
+  <img src="AppStore/Screenshots/iPhone-6.9/4-progress.png" width="200" alt="Progress">
+  <img src="AppStore/Screenshots/Watch-Ultra/1-set.png" width="150" alt="Apple Watch">
 </p>
 
 ## Features
